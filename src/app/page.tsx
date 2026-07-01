@@ -11,13 +11,14 @@ export default function Home() {
   const heroData = {
     title: (
       <>
-        Especialistas em <span className="text-primary">Legalização de Empresas</span> e Abertura de CNPJ.
+        Regularize sua empresa.<br />
+        <span className="text-primary">Licenças e alvarás do jeito certo.</span>
       </>
     ),
-    subtitle: 'Soluções contábeis completas para abertura, obtenção de alvarás de funcionamento e gestão societária sem burocracia.',
+    subtitle: 'Assessoria completa para obtenção, renovação e regularização de licenças, alvarás, registros e cadastros obrigatórios em todo o território nacional.',
     actions: [
       {
-        text: 'Abra sua empresa sem burocracias',
+        text: 'Regularize sua empresa agora',
         href: 'https://wa.me/5511919679711',
         variant: 'default' as const,
       },
@@ -29,14 +30,14 @@ export default function Home() {
     ],
     stats: [
       {
-        value: '10k+',
-        label: 'Empresas Legalizadas',
+        value: '+2.000',
+        label: 'Empresas Regularizadas',
         icon: <Building2 className="h-5 w-5 text-muted-foreground" />,
       },
       {
-        value: '48h',
-        label: 'Abertura Média',
-        icon: <Clock className="h-5 w-5 text-muted-foreground" />,
+        value: '+5 anos',
+        label: 'de Experiência',
+        icon: <Briefcase className="h-5 w-5 text-muted-foreground" />,
       },
       {
         value: 'Zero',
@@ -62,7 +63,6 @@ export default function Home() {
           </div>
           <nav className="hidden md:flex gap-8">
             <Link href="#nichos" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Serviços</Link>
-            <Link href="#nichos" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Especialidades</Link>
             <Link href="#sobre-nos" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Sobre Nós</Link>
             <Link href="#mrr" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Manutenção Legal</Link>
           </nav>
@@ -143,7 +143,7 @@ export default function Home() {
                   Burocracia Zero
                 </h3>
                 <p className="text-primary-foreground/80 text-sm leading-relaxed mb-6">
-                  Tranquilidade total. Nós lidamos diretamente com JUCESP, Receita Federal, Corpo de Bombeiros e ANVISA por você.
+                  Tranquilidade total. Nós lidamos diretamente com prefeituras, Vigilância Sanitária, Conselhos de Medicina e órgãos reguladores por você.
                 </p>
                 <div className="mt-auto pt-4 border-t border-primary-foreground/10">
                   <p className="text-xs font-bold text-accent uppercase tracking-wider">
@@ -275,7 +275,7 @@ export default function Home() {
                 <div className="md:hidden flex h-12 w-12 items-center justify-center rounded-full bg-primary text-primary-foreground font-bold border-4 border-background text-xl z-10 mb-4 mx-auto">2</div>
                 <div className="md:w-1/2 md:pl-16 text-center md:text-left mb-6 md:mb-0">
                   <h3 className="text-2xl font-bold mb-2">2. Reunião de Alinhamento</h3>
-                  <p className="text-muted-foreground">Mapeamos seus CNAEs e definimos exatamente quais alvarás e licenças você precisará.</p>
+                  <p className="text-muted-foreground">Analisamos sua situação atual e mapeamos todas as licenças e regularizações necessárias para o seu segmento.</p>
                 </div>
               </div>
 
@@ -305,7 +305,7 @@ export default function Home() {
               <ul className="space-y-4">
                 <li className="flex items-start">
                   <CheckCircle className="h-6 w-6 text-primary shrink-0 mr-3 mt-0.5" />
-                  <span className="text-foreground font-medium text-lg">Monitoramento ativo de todos os órgãos (VISA, AVCB).</span>
+                  <span className="text-foreground font-medium text-lg">Monitoramento ativo de todos os órgãos reguladores, prefeituras e conselhos profissionais.</span>
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-6 w-6 text-primary shrink-0 mr-3 mt-0.5" />
@@ -339,7 +339,7 @@ export default function Home() {
                     <span className="text-green-600 bg-green-100 px-3 py-1 rounded text-xs font-bold">Regular</span>
                  </div>
                  <div className="flex justify-between items-center bg-muted/30 p-4 rounded-lg">
-                    <span className="font-medium text-foreground">AVCB Bombeiros</span>
+                    <span className="font-medium text-foreground">Licença Sanitária</span>
                     <span className="text-green-600 bg-green-100 px-3 py-1 rounded text-xs font-bold">Regular</span>
                  </div>
                  <div className="flex justify-between items-center bg-muted/30 p-4 rounded-lg border-2 border-accent/20">

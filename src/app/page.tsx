@@ -122,7 +122,7 @@ export default function Home() {
                   Economia de Tempo
                 </h3>
                 <p className="text-primary-foreground/80 text-sm leading-relaxed mb-6">
-                  Liberte seu tempo para focar exclusivamente no seu core business. Nós resolvemos as pendências legais para você escalar suas vendas.
+                  Cuidamos da burocracia para que você possa focar no seu negócio. Transformamos processos burocráticos em soluções ágeis para que você tenha mais tempo para expandir seus resultados.
                 </p>
                 <div className="mt-auto pt-4 border-t border-primary-foreground/10">
                   <p className="text-xs font-bold text-accent uppercase tracking-wider">
@@ -194,15 +194,15 @@ export default function Home() {
                 A <strong className="text-foreground">Permits</strong> nasceu justamente dessa indignação. Cansamos de ver negócios geniais perdendo o timing do mercado e oportunidades valiosas porque estavam presos na burocracia.
               </p>
               <p>
-                Decidimos mapear, simplificar e "hackear" o sistema legal brasileiro. Hoje, após mais de 5 anos de atuação e 2.000 empresas legalizadas, não somos apenas despachantes ou consultores.
+                Decidimos dominar cada detalhe desse processo — órgão por órgão, prazo por prazo. Hoje, com mais de 5 anos de atuação e 2.000 empresas regularizadas, somos muito mais do que um serviço: somos o braço regulatório do seu negócio.
               </p>
               
               {/* Box de Destaque / Desfecho */}
-              <div className="bg-background p-6 rounded-2xl border border-border shadow-sm mt-8 transform transition-transform hover:-translate-y-1">
-                <h4 className="text-xl md:text-2xl font-bold text-primary mb-3">
+              <div className="bg-primary p-6 rounded-2xl shadow-sm mt-8 transform transition-transform hover:-translate-y-1">
+                <h4 className="text-xl md:text-2xl font-bold text-white mb-3">
                   Somos o seu departamento de inteligência regulatória.
                 </h4>
-                <p className="font-semibold text-foreground text-lg border-l-4 border-accent pl-4 py-1">
+                <p className="font-semibold text-white/90 text-lg border-l-4 border-accent pl-4 py-1">
                   Nosso único objetivo: Garantir que você abra as portas e nunca mais precise fechá-las.
                 </p>
               </div>
@@ -313,7 +313,7 @@ export default function Home() {
                 </li>
                 <li className="flex items-start">
                   <CheckCircle className="h-6 w-6 text-primary shrink-0 mr-3 mt-0.5" />
-                  <span className="text-foreground font-medium text-lg">Emissão proativa de CNDs para participar de licitações.</span>
+                  <span className="text-foreground font-medium text-lg">Certidões para participar de licitações.</span>
                 </li>
               </ul>
               <div className="mt-10">
@@ -343,7 +343,7 @@ export default function Home() {
                     <span className="text-green-600 bg-green-100 px-3 py-1 rounded text-xs font-bold">Regular</span>
                  </div>
                  <div className="flex justify-between items-center bg-muted/30 p-4 rounded-lg border-2 border-accent/20">
-                    <span className="font-medium text-foreground">Vigilância Sanitária</span>
+                    <span className="font-medium text-foreground">Cadastro de CNES</span>
                     <span className="text-accent bg-accent/10 px-3 py-1 rounded text-xs font-bold flex items-center">
                       <Clock className="w-3 h-3 mr-1" /> Em Renovação
                     </span>
@@ -360,7 +360,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <Mail className="h-12 w-12 text-accent mb-6" />
-              <h2 className="text-3xl md:text-5xl font-bold mb-6">Pronto para legalizar sua empresa?</h2>
+              <h2 className="text-3xl md:text-5xl font-bold mb-6">Pronto para regularizar sua empresa?</h2>
               <p className="text-lg text-primary-foreground/80 mb-8 leading-relaxed">
                 Fale diretamente com nossa equipe via WhatsApp para atendimento imediato ou preencha o formulário para que um de nossos especialistas analise o cenário do seu negócio.
               </p>

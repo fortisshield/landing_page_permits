@@ -5,20 +5,20 @@ import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
-    question: "Qual é o passo a passo para legalização de empresa Simples Nacional?",
-    answer: "O processo envolve a elaboração do contrato social, registro na Junta Comercial (JUCESP), obtenção do CNPJ na Receita Federal, Inscrição Estadual/Municipal e o Alvará de Funcionamento. Nossa equipe cuida de todas as etapas burocráticas para que sua empresa nasça 100% regularizada no Simples Nacional em poucos dias."
+    question: "Quais licenças e alvarás minha empresa precisa para funcionar regularmente?",
+    answer: "As licenças variam de acordo com o segmento e o município onde a empresa está instalada. Em geral, todo estabelecimento precisa do Alvará de Funcionamento da Prefeitura e, dependendo da atividade, da Licença Sanitária (VISA), do Cadastro CNES (para estabelecimentos de saúde) e de outras autorizações específicas. Nossa equipe analisa a sua situação e mapeia exatamente o que é necessário para o seu segmento."
   },
   {
-    question: "Quais os documentos necessários para abertura de empresa limitada (LTDA)?",
-    answer: "Para abrir uma Sociedade Limitada (LTDA) ou Unipessoal (SLU), você precisará de: RG e CPF ou CNH, comprovante de residência atualizado, certidão de casamento (se aplicável), e o carnê do IPTU do local onde será a sede da empresa. A documentação pode ser enviada de forma 100% digital."
+    question: "Quanto tempo leva para obter ou regularizar um alvará?",
+    answer: "O prazo varia conforme o órgão competente e a complexidade da atividade. Processos mais simples podem ser concluídos em poucos dias; licenças setoriais, como as da Vigilância Sanitária, podem levar semanas. Conduzimos cada etapa da forma mais ágil possível, acompanhando o processo do protocolo até a emissão."
   },
   {
-    question: "Como abrir uma empresa prestadora de serviços rapidamente?",
-    answer: "Aberturas para prestadores de serviços geralmente são mais rápidas, podendo ocorrer em até 48 horas dependendo da prefeitura. Nós realizamos a consulta de viabilidade prévia do local e definimos os CNAEs corretos para garantir a menor carga tributária possível na sua prestação de serviços."
+    question: "O que é o CNES e quando minha clínica ou consultório precisa desse cadastro?",
+    answer: "O CNES (Cadastro Nacional de Estabelecimentos de Saúde) é obrigatório para clínicas, consultórios, laboratórios e demais estabelecimentos de saúde que prestam atendimento, inclusive os que não atendem pelo SUS. Realizamos o cadastro, atualização, alteração e encerramento junto ao Ministério da Saúde, garantindo que o estabelecimento esteja em plena conformidade."
   },
   {
-    question: "Vocês oferecem contabilidade especializada para legalização de clínicas médicas e e-commerces?",
-    answer: "Sim! Somos especialistas na legalização de nichos complexos. Para clínicas médicas, cuidamos do registro no CRM, Vigilância Sanitária e CNES. Para e-commerces e startups, estruturamos a operação para emissão ágil de notas fiscais em múltiplos estados e regimes de tributação adequados."
+    question: "O que acontece se meu alvará vencer ou eu operar sem a licença correta?",
+    answer: "Operar com alvará vencido ou sem as licenças exigidas expõe seu negócio a multas, autuações e até interdição pelo órgão fiscalizador. Com o nosso serviço de Manutenção Legal, monitoramos todos os vencimentos e cuidamos das renovações com antecedência, para que você nunca seja pego de surpresa."
   }
 ];
 
@@ -51,7 +51,7 @@ export function FaqSection() {
       <div className="container max-w-4xl mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-5xl font-bold mb-4 tracking-tight">Dúvidas Frequentes</h2>
-          <p className="text-lg text-muted-foreground">Tudo o que você precisa saber sobre abertura e legalização de empresas.</p>
+          <p className="text-lg text-muted-foreground">Tudo o que você precisa saber sobre licenças, alvarás e regularizações empresariais.</p>
         </div>
 
         <div className="space-y-4">

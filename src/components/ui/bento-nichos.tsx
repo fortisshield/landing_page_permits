@@ -1,4 +1,5 @@
 import { FileText, CheckCircle2, ShieldCheck, ClipboardList, RefreshCw, UserCheck, Stethoscope, MapPin } from "lucide-react";
+import licencasAlvaras from '@/app/licencas_e_alvaras.jpg';
 
 export function BentoNichos() {
   return (
@@ -12,7 +13,7 @@ export function BentoNichos() {
               alt="Licenças e Alvarás"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               loading="lazy"
-              src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?q=80&w=2071&auto=format&fit=crop"
+              src={licencasAlvaras.src}
             />
           </div>
           <div className="flex flex-1 flex-col p-6 md:p-8 gap-3">
@@ -25,6 +26,20 @@ export function BentoNichos() {
               <p className="text-muted-foreground text-sm mt-2 max-w-md">
                 Obtenção, renovação e regularização de licenças e alvarás exigidos pelos órgãos competentes. Do protocolo à aprovação, nós conduzimos todo o processo.
               </p>
+              <div className="flex flex-wrap gap-2 mt-3">
+                {[
+                  'Alvará de Funcionamento',
+                  'Licenciamento Sanitário',
+                  'AVCB / CLCB',
+                  'CETESB e Licenças Ambientais',
+                  'POP e Manual de Boas Práticas',
+                  'Regularização e Pré-vistoria',
+                ].map((tag) => (
+                  <span key={tag} className="inline-flex items-center rounded-full border border-border bg-muted/60 px-3 py-1 text-xs font-medium text-foreground/70">
+                    {tag}
+                  </span>
+                ))}
+              </div>
             </div>
             <div className="mt-auto flex w-full flex-col items-start gap-3 sm:flex-row sm:items-center sm:justify-between pt-4 border-t border-border/50">
               <div className="flex flex-col">
@@ -96,14 +111,14 @@ export function BentoNichos() {
 
           {/* Direita — Receituários Médicos (card com imagem dark) */}
           <div className="col-span-12 min-h-[300px] relative overflow-hidden rounded-[2rem] lg:col-span-6 group shadow-sm hover:shadow-md transition-shadow">
-            <div className="absolute inset-0 bg-black/45 z-10 transition-colors group-hover:bg-black/55"></div>
+            <div className="absolute inset-0 bg-black/65 z-10"></div>
             <img
               alt="Receituários Médicos"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?q=80&w=1980&auto=format&fit=crop"
             />
 
-            <div className="relative z-20 p-6 md:p-8 flex flex-col h-full justify-between text-white">
+            <div className="relative z-20 p-6 md:p-8 flex flex-col h-full justify-between text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
               <div className="flex items-center gap-2 text-accent mb-2">
                 <Stethoscope className="w-5 h-5" />
                 <span className="text-xs font-bold uppercase tracking-wider">Saúde e Clínicas</span>
@@ -113,7 +128,7 @@ export function BentoNichos() {
                 <h3 className="text-2xl font-bold mb-2">
                   Receituários Médicos junto aos Conselhos de Medicina
                 </h3>
-                <p className="text-sm text-white/80 mb-6 max-w-sm leading-relaxed">
+                <p className="text-sm text-white mb-6 max-w-sm leading-relaxed">
                   Solicitação e renovação de receituários e notificações de receita junto ao CFM e Conselhos Regionais de Medicina.
                 </p>
                 <a href="https://wa.me/5511919679711" target="_blank" rel="noopener noreferrer" className="inline-flex h-10 items-center justify-center rounded-lg bg-white text-black px-6 text-sm font-bold shadow hover:bg-white/90 transition-colors w-full sm:w-auto">
@@ -129,14 +144,14 @@ export function BentoNichos() {
 
           {/* Esquerda — Quem Atendemos (card com imagem) */}
           <div className="relative col-span-12 h-[250px] sm:h-[300px] md:col-span-8 rounded-[2rem] overflow-hidden group shadow-sm hover:shadow-md transition-shadow">
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent z-10"></div>
+            <div className="absolute inset-0 bg-black/65 z-10"></div>
             <img
               alt="Quem Atendemos"
               className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
               src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop"
             />
 
-            <div className="relative z-20 p-6 md:p-8 flex flex-col h-full justify-end text-white">
+            <div className="relative z-20 p-6 md:p-8 flex flex-col h-full justify-end text-white drop-shadow-[0_2px_8px_rgba(0,0,0,0.8)]">
               <div className="flex items-center gap-2 text-accent mb-2">
                 <UserCheck className="w-5 h-5" />
                 <span className="text-xs font-bold uppercase tracking-wider">Quem Atendemos</span>
@@ -144,7 +159,7 @@ export function BentoNichos() {
               <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
                 <div>
                   <h3 className="text-2xl md:text-3xl font-bold mb-2">Empresas, Clínicas, Consultórios e Profissionais Liberais</h3>
-                  <p className="text-sm md:text-base text-white/80 max-w-md">
+                  <p className="text-sm md:text-base text-white max-w-md">
                     Atendemos qualquer segmento que necessite de regularização documental para operar com segurança e em conformidade com a legislação.
                   </p>
                 </div>

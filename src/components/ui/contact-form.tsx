@@ -14,7 +14,7 @@ export function ContactForm() {
     const whatsapp = formData.get('whatsapp') as string;
     const cnpj = hasCnpj === 'sim' ? (formData.get('cnpj') as string) : 'Não possui';
 
-    const message = `Vim do site e queria falar sobre legalização para minha empresa
+    const message = `Vim do site e queria falar sobre regularização da minha empresa
 
 Abaixo os dados preenchidos no formulário:
 *Nome:* ${nome}

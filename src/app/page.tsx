@@ -101,7 +101,7 @@ export default function Home() {
                   Segurança Jurídica
                 </h3>
                 <p className="text-primary-foreground/80 text-sm leading-relaxed mb-6">
-                  Proteção total contra multas, autuações e fiscalização surpresa. Mantenha sua empresa 100% legalizada e durma tranquilo.
+                  Proteção total contra multas, autuações e fiscalização surpresa. Mantenha sua empresa 100% em conformidade e durma tranquilo.
                 </p>
                 <div className="mt-auto pt-4 border-t border-primary-foreground/10">
                   <p className="text-xs font-bold text-accent uppercase tracking-wider">

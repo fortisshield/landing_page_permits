@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { DM_Sans } from "next/font/google";
 import "./globals.css";
+import logoPermits from '@/app/png permits.png';
 
 const dmSans = DM_Sans({
   variable: "--font-dm-sans",
@@ -38,6 +39,7 @@ export default function RootLayout({
       className={`${dmSans.variable} font-sans antialiased scroll-smooth`}
     >
       <head>
+        <link rel="icon" href={logoPermits.src} type="image/png" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaJSON) }}

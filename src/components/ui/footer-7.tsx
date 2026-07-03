@@ -1,5 +1,6 @@
-import { ShieldCheck, Code } from "lucide-react";
+import { Code } from "lucide-react";
 import Link from "next/link";
+import logoPermits from '@/app/png permits.png';
 
 export function Footer7() {
   return (
@@ -9,9 +10,9 @@ export function Footer7() {
           
           {/* Brand Col */}
           <div className="flex flex-col gap-4">
-            <div className="flex items-center gap-2">
-              <ShieldCheck className="h-6 w-6 text-accent" />
-              <span className="text-xl font-bold tracking-tight text-primary">Permits</span>
+            <div className="flex items-center gap-3">
+              <img src={logoPermits.src} alt="Permits" className="h-10 w-auto object-contain" />
+              <span className="text-xl font-bold tracking-widest uppercase text-accent">Permits</span>
             </div>
             <p className="text-sm text-muted-foreground max-w-xs">
               Abertura, regularização e gestão de licenças sem burocracia para o seu negócio decolar.

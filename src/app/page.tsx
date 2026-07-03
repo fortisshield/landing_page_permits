@@ -1,4 +1,5 @@
 import { CheckCircle2, ArrowRight, ShieldCheck, Clock, FileText, ChevronRight, CheckCircle, Building2, Stethoscope, Factory, Utensils, Mail, Users, Briefcase, MapPin, Link as LinkIcon } from "lucide-react";
+import logoPermits from '@/app/png permits.png';
 import Link from "next/link";
 import HeroSection from '@/components/ui/hero-section-9';
 import { Footer7 } from '@/components/ui/footer-7';
@@ -57,9 +58,9 @@ export default function Home() {
       {/* HEADER */}
       <header className="sticky top-0 z-50 w-full border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container flex h-16 items-center justify-between">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="h-6 w-6 text-primary" />
-            <span className="text-xl font-bold text-primary tracking-tight">Permits</span>
+          <div className="flex items-center gap-3">
+            <img src={logoPermits.src} alt="Permits" className="h-10 w-auto object-contain" />
+            <span className="text-xl font-bold tracking-widest uppercase text-accent">Permits</span>
           </div>
           <nav className="hidden md:flex gap-8">
             <Link href="#nichos" className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors">Serviços</Link>
